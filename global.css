@@ -1,2 +1,13 @@
 @import 'tailwindcss';
 @import 'uniwind';
+
+@layer theme {
+  :root {
+    @variant light {
+        --color-background: #f6f6f6;
+    }
+    @variant dark {
+        --color-background: #000000;
+    }
+  }
+}
